@@ -3,235 +3,101 @@ permalink: /terms/
 title: "Terms"
 ---
 
-# Terms and Conditions
+# Terms of Service
 
-**Last updated: March 4, 2025**
+**Last updated: December 21, 2026**
 
-Please read these terms and conditions carefully before using Our Services.
+These Terms of Service ("Terms") govern your use of Org Chart, an app for HubSpot that builds org charts and account maps inside HubSpot records (the "Service"). Please read them carefully. By installing or using the Service you agree to these Terms. If you use the Service on behalf of a company or other organisation, you confirm that you are authorised to accept these Terms for it, and "you" includes that organisation.
 
-## Interpretation and Definitions
+## 1. Who we are
 
-### Interpretation
+The Service is provided by **David Gomez**, a sole trader trading as **Org Chart** ("we", "us", "our"), 27 King Street, London W2 9LA, United Kingdom. Contact: [support@meddiccscore.com](mailto:support@meddiccscore.com).
 
-The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.
+Org Chart is an independent product. It is available in the HubSpot App Marketplace, but it is not made, endorsed or supported by HubSpot, Inc.
 
-### Definitions
+## 2. The Service
 
-For the purposes of these Terms and Conditions:
+Org Chart connects to your HubSpot portal through HubSpot's OAuth authorisation. It reads the HubSpot records needed to build org charts (such as contacts, companies, deals and their activity) and stores the org charts you create. With one click, AI can propose an org chart, reporting lines and buying roles; you can then edit them.
 
-- **Application** means the software application Org Chart, an add-on to HubSpot.
-- **Application Store** means the digital distribution service operated and developed by HubSpot Inc. (HubSpot Marketplace) in which the Application has been downloaded.
-- **Affiliate** means an entity that controls, is controlled by or is under common control with a party, where “control” means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.
-- **Country** refers to: United Kingdom
-- **Company** (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to Org Chart.
-- **Device** means any device that can access the Service such as a computer, a cellphone or a digital tablet.
-- **Feedback** means feedback, innovations or suggestions sent by You regarding the attributes, performance or features of our Service.
-- **Goods** refer to the items offered for sale on the Service.
-- **In-app Purchase** refers to the purchase of a product, item, service or Subscription made through the Application and subject to these Terms and Conditions and/or the Application Store’s own terms and conditions.
-- **Orders** mean a request by You to purchase Goods from Us.
-- **Service** refers to the Application.
-- **Subscriptions** refer to the services or access to the Service offered on a subscription basis by the Company to You.
-- **Terms and Conditions** (also referred as “Terms”) mean these Terms and Conditions that form the entire agreement between You and the Company regarding the use of the Service.
-- **Third-party Social Media Service** means any services or content (including data, information, products or services) provided by a third-party that may be displayed, included or made available by the Service.
-- **You** means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.
+- You need a HubSpot account and the permissions HubSpot requires to install the app. Your use of HubSpot remains subject to HubSpot's own terms.
+- You can disconnect the Service at any time by uninstalling the app from your HubSpot portal.
+- We may improve, change or remove features. If we remove a feature that is material to a paid plan you are on, we will tell you in advance and you may cancel and receive a pro-rata refund for the unused part of the period you have paid for.
 
-## Acknowledgment
+## 3. AI-generated content
 
-These are the Terms and Conditions governing the use of this Service and the agreement that operates between You and the Company. These Terms and Conditions set out the rights and obligations of all users regarding the use of the Service.
+Org charts, reporting lines, buying roles, confidence labels and scores proposed by AI are suggestions based on the data in your CRM. They can be incomplete or wrong. You are responsible for reviewing them before you rely on them or share them. AI features are provided by third-party providers listed in our [Privacy Policy](/privacy/#use-of-ai-services). We do not allow your data to be used to train their models.
 
-Your access to and use of the Service is conditioned on Your acceptance of and compliance with these Terms and Conditions. These Terms and Conditions apply to all visitors, users and others who access or use the Service.
+## 4. Your account and acceptable use
 
-By accessing or using the Service You agree to be bound by these Terms and Conditions. If You disagree with any part of these Terms and Conditions then You may not access the Service.
+You agree not to:
 
-You represent that you are of legal age in your jurisdiction to form a binding contract, and at least thirteen (13) years old. Children under the age of thirteen (13) are not permitted to use any of the Services. If you are between thirteen (13) and eighteen (18) years old, you must review this Agreement with your parent or guardian, and have them accept and approve your use of the Services.
+- use the Service in breach of any law, including data protection law;
+- add personal data to HubSpot, or process it through the Service, without a lawful basis to do so;
+- try to access data or portals you are not authorised to access, or to break, probe or overload the Service;
+- copy, resell, reverse engineer or build a competing product from the Service, except where the law allows it;
+- use the Service to send spam or unlawful marketing.
 
-Your access to and use of the Service is also conditioned on Your acceptance of and compliance with the Privacy Policy of the Company. Our Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your personal information when You use the Application or the Website and tells You about Your privacy rights and how the law protects You. Please read Our Privacy Policy carefully before using Our Service.
+We may suspend access if we reasonably believe you are breaching this section or putting the Service or other users at risk. Where reasonable, we will tell you first and give you a chance to fix the problem.
 
-## Placing Orders for Goods
+## 5. Your data
 
-By placing an Order for Goods through the Service, You warrant that You are legally capable of entering into binding contracts.
+You keep all rights to the data in your HubSpot portal and to the org charts you create ("Customer Data"). You give us permission to process Customer Data only to provide, secure and support the Service. Where Customer Data includes personal data, you are the controller and we act as your processor; our [Privacy Policy](/privacy/) explains how we handle it, including the sub-processors we use.
 
-### Your Information
+When you uninstall the app or ask us to close your account, we delete the org charts and HubSpot data we store for you, as described in the Privacy Policy, except for what we must keep by law (for example invoices).
 
-If You wish to place an Order for Goods available on the Service, You may be asked to supply certain information relevant to Your Order including, without limitation, Your name, Your email, Your phone number, Your credit card number, the expiration date of Your credit card, Your billing address, and Your shipping information.
+## 6. Plans, trials and payment
 
-You represent and warrant that: (i) You have the legal right to use any credit or debit card(s) or other payment method(s) in connection with any Order; and that (ii) the information You supply to us is true, correct and complete.
+- **Free plan.** Up to 10 org charts, at no cost. We may change the limits of the free plan with reasonable notice.
+- **Paid plans.** Paid plans (such as Premium, per user, and Team) are billed in advance, monthly or annually, through Stripe. Current prices are shown on our [website](/#pricing) and at checkout. Prices are in US dollars and may exclude taxes, which are added where applicable.
+- **Trials.** We may offer a free trial (for example 30 days with a promotional code). The conditions are shown when you start it. If a payment method is taken at the start of the trial, the subscription starts at the end of the trial unless you cancel before then.
+- **Renewal.** Subscriptions renew automatically for the same period until you cancel. You can cancel at any time from the billing portal or by writing to us; you keep access until the end of the period you have paid for.
+- **Price changes.** We will give you at least 30 days' notice of a price change. It applies from your next renewal, and you can cancel before it takes effect.
+- **Failed payments.** If a payment fails, we may move your account to the free plan after telling you.
 
-By submitting such information, You grant us the right to provide the information to payment processing third parties for purposes of facilitating the completion of Your Order.
+## 7. Refunds
 
-### Order Cancellation
+If you cancel within 30 days of your first payment for a plan, we will refund that payment in full. After that, payments are not refundable except where the law requires, or where we decide to make an exception. This does not affect your statutory rights.
 
-We reserve the right to refuse or cancel Your Order at any time for certain reasons including but not limited to:
+## 8. Availability and support
 
-- Goods availability
-- Errors in the description or prices for Goods
-- Errors in Your Order
-  We reserve the right to refuse or cancel Your Order if fraud or an unauthorized or illegal transaction is suspected.
+We work to keep the Service available and secure, but we do not promise that it will be uninterrupted or free of errors. The Service depends on HubSpot and other third-party services that we do not control. Support is provided by email at [support@meddiccscore.com](mailto:support@meddiccscore.com).
 
-#### Your Order Cancellation Rights
+## 9. Intellectual property
 
-Any Goods you purchase can only be returned in accordance with these Terms and Conditions and Our Returns Policy. Please read our Returns Policy to learn more about your right to cancel Your Order.
+We own the Service, its software, design and brand. We give you a non-exclusive, non-transferable right to use the Service while these Terms apply. If you send us feedback or suggestions, we may use them without any obligation to you.
 
-### Availability, Errors and Inaccuracies
+## 10. Liability
 
-We are constantly updating Our offerings of Goods on the Service. The Goods available on Our Service may be mispriced, described inaccurately, or unavailable, and We may experience delays in updating information regarding our Goods on the Service and in Our advertising on other websites.
+Nothing in these Terms limits or excludes liability for death or personal injury caused by negligence, for fraud or fraudulent misrepresentation, or any other liability that cannot be limited or excluded under the law of England and Wales.
 
-We cannot and do not guarantee the accuracy or completeness of any information, including prices, product images, specifications, availability, and services. We reserve the right to change or update information and to correct errors, inaccuracies, or omissions at any time without prior notice.
+Subject to that:
 
-### Prices Policy
+- we are not liable for indirect or consequential loss, or for loss of profits, revenue, business, goodwill or anticipated savings;
+- we are not liable for decisions you make based on AI-generated suggestions you did not review, or for problems caused by HubSpot or other third-party services;
+- our total liability to you arising out of or in connection with the Service in any 12-month period is limited to the greater of the amount you paid us in that period and £100.
 
-The Company reserves the right to revise its prices at any time prior to accepting an Order.
+The Service is provided for business use. If you are a consumer, you also have the rights given to you by consumer law, and nothing in these Terms affects them.
 
-The prices quoted may be revised by the Company subsequent to accepting an Order in the event of any occurrence affecting delivery caused by government action, variation in customs duties, increased shipping charges, higher foreign exchange costs and any other matter beyond the control of the Company. In that event, You will have the right to cancel Your Order.
+## 11. Termination
 
-### Payments
+You can stop using the Service at any time by uninstalling the app and, for paid plans, cancelling your subscription. We may end these Terms or close accounts with 30 days' notice by email, or immediately if you seriously breach them. If we end a paid plan without cause, we will refund the unused part of the period you have paid for. Sections 5, 9, 10 and 13 survive termination.
 
-All Goods purchased are subject to a one-time payment. Payment can be made through various payment methods we have available, such as Visa, MasterCard, Affinity Card, American Express cards or online payment methods (PayPal, for example).
+## 12. Changes to these Terms
 
-Payment cards (credit cards or debit cards) are subject to validation checks and authorization by Your card issuer. If we do not receive the required authorization, We will not be liable for any delay or non-delivery of Your Order.
+We may update these Terms. If a change is material, we will tell you by email or in the app at least 30 days before it takes effect. If you do not agree, you can cancel before then. Continuing to use the Service after the change takes effect means you accept the updated Terms.
 
-## Free Version
+## 13. Governing law and disputes
 
-The Company may, at its sole discretion, offer a free version of the Service with limited features. The free version is provided "AS IS" and "AS AVAILABLE" without any warranties or guarantees of any kind. The Company reserves the right to modify or discontinue the free version at any time without prior notice.
+These Terms, and any dispute or claim arising out of or in connection with them, are governed by the law of England and Wales. The courts of England and Wales have exclusive jurisdiction, except that if you are a consumer living elsewhere in the UK or in the EU you may also bring proceedings in the courts where you live and keep the protection of the mandatory laws of your country.
 
-## Trial Periods
+Please contact us first: most problems can be solved quickly by email.
 
-The Company may offer trial periods for certain Subscription plans. During the trial period, You will have access to the Service for a limited time at no cost. At the end of the trial period, You will be automatically charged for the Subscription plan unless You cancel before the trial period ends. The terms of the trial period, including its duration, will be specified at the time of the offer.
+## 14. General
 
-## Subscriptions
+If any part of these Terms is found unenforceable, the rest remains in force. Not enforcing a right straight away does not mean we waive it. You may not transfer these Terms without our consent; we may transfer them to someone who takes over the Service, and we will tell you if we do. These Terms, with our [Privacy Policy](/privacy/) and [Security Policy](/security/), are the whole agreement between us about the Service.
 
-### Subscription period
+## Contact
 
-The Service or some parts of the Service are available only with a paid Subscription. You will be billed in advance on a recurring and periodic basis (such as monthly or annually), depending on the type of Subscription plan you select when purchasing the Subscription.
-
-At the end of each period, Your Subscription will automatically renew under the exact same conditions unless You cancel it or the Company cancels it.
-
-### Subscription cancellations
-
-You may cancel Your Subscription renewal either through Your Account settings page or by contacting the Company. If You cancel within 30 days of the initial purchase, You are eligible for a full refund of the fees paid. If You cancel after the 30-day period, You will not receive a refund for the fees already paid for Your current Subscription period, but You will be able to access the Service until the end of Your current Subscription period.
-
-### Billing
-
-You shall provide the Company with accurate and complete billing information including full name, address, state, zip code, telephone number, and a valid payment method information.
-
-Should automatic billing fail to occur for any reason, the Company will issue an electronic invoice indicating that you must proceed manually, within a certain deadline date, with the full payment corresponding to the billing period as indicated on the invoice.
-
-If the Subscription has been made through an In-app Purchase, all billing is handled by the Application Store and is governed by the Application Store’s own terms and conditions.
-
-### Fee Changes
-
-The Company, in its sole discretion and at any time, may modify the Subscription fees. Any Subscription fee change will become effective at the end of the then-current Subscription period.
-
-The Company will provide You with reasonable prior notice of any change in Subscription fees to give You an opportunity to terminate Your Subscription before such change becomes effective.
-
-Your continued use of the Service after the Subscription fee change comes into effect constitutes Your agreement to pay the modified Subscription fee amount.
-
-## Discount Coupons
-
-The Company may offer discount coupons that provide a reduction in the Subscription fees or other charges. Discount coupons are subject to the terms and conditions specified at the time of the offer. Discount coupons cannot be redeemed for cash, transferred, or combined with other offers unless explicitly stated. The Company reserves the right to modify or cancel discount coupons at any time without prior notice.
-
-### Refunds
-
-Except when required by law, paid Subscription fees are non-refundable after the first 30 days. However, if You cancel Your Subscription within 30 days of purchase, You are eligible for a full refund.
-
-Other refund requests for Subscriptions beyond the 30-day period may be considered by the Company on a case-by-case basis and granted at the sole discretion of the Company.
-
-## In-app Purchases
-
-The Application may include In-app Purchases that allow you to access premium features, services, or Subscriptions.
-
-More information about how you may be able to manage In-app Purchases using your Device may be set out in your Device’s Help settings.
-
-In-app Purchases can only be consumed within the Application. If you make an In-app Purchase, that In-app Purchase cannot be cancelled after you have initiated access to the premium features. In-app Purchases cannot be redeemed for cash or other consideration or otherwise transferred.
-
-If any In-app Purchase does not work once you have successfully accessed the premium features, we will, after becoming aware of the fault or being notified of the fault by You, investigate the reason for the fault. We will act reasonably in deciding whether to provide You with access to the premium features or issue You with a patch to repair the fault. In no event will We charge You to replace or repair the In-app Purchase. In the unlikely event that we are unable to provide access to the premium features or are unable to do so within a reasonable period of time and without significant inconvenience to You, We will refund You an amount up to the cost of the relevant In-app Purchase. Alternatively, if You wish to request a refund, You may do so by contacting Us directly.
-
-You acknowledge and agree that all billing and transaction processes are handled by Us directly using Stripe and are governed by Our own terms and conditions.
-
-If you have any payment-related issues with In-app Purchases, then you need to contact Us directly.
-
-## Intellectual Property
-
-The Service and its original content (excluding Content provided by You or other users), features and functionality are and will remain the exclusive property of the Company and its licensors.
-
-The Service is protected by copyright, trademark, and other laws of both the Country and foreign countries.
-
-Our trademarks and trade dress may not be used in connection with any product or service without the prior written consent of the Company.
-
-## Your Feedback to Us
-
-You assign all rights, title and interest in any Feedback You provide the Company. If for any reason such assignment is ineffective, You agree to grant the Company a non-exclusive, perpetual, irrevocable, royalty free, worldwide right and license to use, reproduce, disclose, sub-license, distribute, modify and exploit such Feedback without restriction.
-
-## Links to Other Websites
-
-Our Service may contain links to third-party web sites or services that are not owned or controlled by the Company.
-
-The Company has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third party web sites or services. You further acknowledge and agree that the Company shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with the use of or reliance on any such content, goods or services available on or through any such web sites or services.
-
-We strongly advise You to read the terms and conditions and privacy policies of any third-party web sites or services that You visit.
-
-## Use of OpenAI and ChatGPT
-
-Our app integrates services powered by OpenAI's ChatGPT, an advanced language model that facilitates dynamic interactions and content generation. See our [Privacy Policy](/privacy-policy) for more information.
-
-## Termination
-
-We may terminate or suspend Your access immediately, without prior notice or liability, for any reason whatsoever, including without limitation if You breach these Terms and Conditions.
-
-Upon termination, Your right to use the Service will cease immediately.
-
-## Limitation of Liability
-
-Notwithstanding any damages that You might incur, the entire liability of the Company and any of its suppliers under any provision of this Terms and Your exclusive remedy for all of the foregoing shall be limited to the amount actually paid by You through the Service.
-
-To the maximum extent permitted by applicable law, in no event shall the Company or its suppliers be liable for any special, incidental, indirect, or consequential damages whatsoever (including, but not limited to, damages for loss of profits, loss of data or other information, for business interruption, for personal injury, loss of privacy arising out of or in any way related to the use of or inability to use the Service, third-party software and/or third-party hardware used with the Service, or otherwise in connection with any provision of this Terms), even if the Company or any supplier has been advised of the possibility of such damages and even if the remedy fails of its essential purpose.
-
-Some states do not allow the exclusion of implied warranties or limitation of liability for incidental or consequential damages, which means that some of the above limitations may not apply. In these states, each party’s liability will be limited to the greatest extent permitted by law.
-
-## "AS IS" and "AS AVAILABLE" Disclaimer
-
-The Service is provided to You "AS IS" and "AS AVAILABLE" and with all faults and defects without warranty of any kind. To the maximum extent permitted under applicable law, the Company, on its own behalf and on behalf of its Affiliates and its and their respective licensors and service providers, expressly disclaims all warranties, whether express, implied, statutory or otherwise, with respect to the Service, including all implied warranties of merchantability, fitness for a particular purpose, title and non-infringement, and warranties that may arise out of course of dealing, course of performance, usage or trade practice. Without limitation to the foregoing, the Company provides no warranty or undertaking, and makes no representation of any kind that the Service will meet Your requirements, achieve any intended results, be compatible or work with any other software, applications, systems or services, operate without interruption, meet any performance or reliability standards or be error free or that any errors or defects can or will be corrected.
-
-Without limiting the foregoing, neither the Company nor any of the company’s provider makes any representation or warranty of any kind, express or implied: (i) as to the operation or availability of the Service, or the information, content, and materials or products included thereon; (ii) that the Service will be uninterrupted or error-free; (iii) as to the accuracy, reliability, or currency of any information or content provided through the Service; or (iv) that the Service, its servers, the content, or e-mails sent from or on behalf of the Company are free of viruses, scripts, trojan horses, worms, malware, timebombs or other harmful components.
-
-Some jurisdictions do not allow the exclusion of certain types of warranties or limitations on applicable statutory rights of a consumer, so some or all of the above exclusions and limitations may not apply to You. But in such a case the exclusions and limitations set forth in this section shall be applied to the greatest extent enforceable under applicable law.
-
-## Governing Law
-
-The laws of the United Kingdom, excluding its conflicts of law rules, shall govern this Terms and Your use of the Service. Your use of the Application may also be subject to other local, state, national, or international laws.
-
-## Disputes Resolution
-
-If You have any concern or dispute about the Service, You agree to first try to resolve the dispute informally by contacting the Company.
-
-## For European Union (EU) Users
-
-If You are a European Union consumer, you will benefit from any mandatory provisions of the law of the country in which you are resident in.
-
-## Severability and Waiver
-
-### Severability
-
-If any provision of these Terms is held to be unenforceable or invalid, such provision will be changed and interpreted to accomplish the objectives of such provision to the greatest extent possible under applicable law and the remaining provisions will continue in full force and effect.
-
-### Waiver
-
-Except as provided herein, the failure to exercise a right or to require performance of an obligation under this Terms shall not effect a party’s ability to exercise such right or require such performance at any time thereafter nor shall be the waiver of a breach constitute a waiver of any subsequent breach.
-
-## Translation Interpretation
-
-These Terms and Conditions may have been translated if We have made them available to You on our Service. You agree that the original English text shall prevail in the case of a dispute.
-
-## Changes to These Terms and Conditions
-
-We reserve the right, at Our sole discretion, to modify or replace these Terms at any time. If a revision is material We will make reasonable efforts to provide at least 30 days’ notice prior to any new terms taking effect. What constitutes a material change will be determined at Our sole discretion.
-
-By continuing to access or use Our Service after those revisions become effective, You agree to be bound by the revised terms. If You do not agree to the new terms, in whole or in part, please stop using the website and the Service.
-
-## Contact Us
-
-For any questions or concerns regarding these terms, you may contact us using the following details:
-
-- {{ site.email }}
-
----
+David Gomez, trading as Org Chart  
+27 King Street, London W2 9LA, United Kingdom  
+[support@meddiccscore.com](mailto:support@meddiccscore.com)
