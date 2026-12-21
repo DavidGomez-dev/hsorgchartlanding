@@ -114,19 +114,17 @@ site_og_image | escape -%} {%- if page.date -%} {%- assign og_type = "article" -
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["WebApplication", "MobileApplication"],
-    "name": "{{ site.author.name }}",
-    "operatingSystem": ["ANDROID", "IOS"],
-    "applicationCategory": "UtilitiesApplication",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.7",
-      "ratingCount": "123"
-    },
+    "@type": "WebApplication",
+    "name": "{{ site.title }}",
+    "url": "https://orgchart.work",
+    "operatingSystem": "Web",
+    "applicationCategory": "BusinessApplication",
+    "description": "{{ site.description }}",
     "offers": {
       "@type": "Offer",
-      "price": "1.00",
-      "priceCurrency": "USD"
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free plan with 10 org charts; paid plans on the pricing section."
     }
   }
 </script>
