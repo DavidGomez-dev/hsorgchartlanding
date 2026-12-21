@@ -5,7 +5,7 @@ title: "Security Policy"
 
 # Security Policy
 
-**Last updated: March 4, 2025**
+**Last updated: December 21, 2026**
 
 At Org Chart, we take the security of our users' data very seriously. This Security Policy outlines the measures we take to protect your information and ensure the integrity and confidentiality of your data.
 
@@ -13,7 +13,7 @@ At Org Chart, we take the security of our users' data very seriously. This Secur
 
 ### How Your Data is Stored
 
-Your data is stored securely on servers located in Frankfurt, Germany, managed by Amazon Web Services (AWS). We use (Under NDA) for our database storage, which is also hosted on AWS. AWS provides robust security measures to protect your data, including physical security controls, network security, and data encryption.
+Your data is stored securely on servers located in the European Union, run by a major cloud provider. For security reasons we do not publish the names of our hosting and database providers (Under NDA); customers can request them by email. Our providers apply physical security controls, network security and data encryption.
 
 ### How Your Data is Transferred
 
@@ -27,7 +27,7 @@ We implement a variety of security measures to maintain the safety of your perso
 - **Access Controls**: Access to your data is restricted to authorized personnel only, and we regularly review our access controls to ensure they are up-to-date.
 - **Regular Security Audits**: We conduct regular security audits and assessments to identify and address potential vulnerabilities in our systems.
 - **Data Anonymization**: Where possible, we anonymize data to protect your privacy.
-- **Daily Backups**: We perform daily backups of our (Under NDA) database to ensure data integrity and availability.
+- **Daily Backups**: We perform daily backups of our database to ensure data integrity and availability.
 
 ## Authentication and Authorization
 
