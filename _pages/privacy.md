@@ -72,8 +72,8 @@ For each request we send only the CRM data needed to propose that org chart. Pro
 
 | Provider | Purpose | Location |
 | --- | --- | --- |
-| Amazon Web Services | Application hosting | Frankfurt, Germany |
-| MongoDB, Inc. (MongoDB Atlas) | Database, hosted on AWS | Frankfurt, Germany |
+| Under NDA | Cloud infrastructure (application hosting) | European Union |
+| Under NDA | Database infrastructure | European Union |
 | Stripe | Payments and billing | United States / Ireland |
 | Brevo (Sendinblue SAS) | Service and product emails, website forms | France (EU) |
 | Google | Email for support; website analytics and tag manager (only with consent) | United States / EU |

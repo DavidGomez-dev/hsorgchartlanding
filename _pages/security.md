@@ -13,7 +13,7 @@ At Org Chart, we take the security of our users' data very seriously. This Secur
 
 ### How Your Data is Stored
 
-Your data is stored securely on servers located in Frankfurt, Germany, managed by Amazon Web Services (AWS). We use MongoDB Atlas for our database, also hosted on AWS in Frankfurt. AWS provides robust security measures to protect your data, including physical security controls, network security, and data encryption.
+Your data is stored securely on servers located in the European Union, run by a major cloud provider. For security reasons we do not publish the names of our hosting and database providers (Under NDA); customers can request them by email. Our providers apply physical security controls, network security and data encryption.
 
 ### How Your Data is Transferred
 
