@@ -83,18 +83,43 @@
                 </p>
               </div>
               <!-- Usage figures (from the Org Chart database, December 2026) -->
-              <div
-                class="d-flex flex-column flex-sm-row justify-content-center justify-content-md-start align-items-center gap-4 mt-5"
-              >
-                <div class="text-center text-md-start">
-                  <div class="fw-bold fs-4">3,000+</div>
-                  <div class="text-muted">org charts built in HubSpot</div>
-                </div>
-                <div class="text-center text-md-start">
-                  <div class="fw-bold fs-4">100+</div>
-                  <div class="text-muted">HubSpot portals</div>
+              <div class="d-flex justify-content-center mt-4">
+                <div class="usage-strip">
+                  <span class="usage-item"
+                    ><i class="bi bi-diagram-3" aria-hidden="true"></i
+                    ><strong>3,000+</strong> org charts built</span
+                  >
+                  <span class="usage-sep" aria-hidden="true"></span>
+                  <span class="usage-item"
+                    ><i class="bi bi-building" aria-hidden="true"></i
+                    ><strong>100+</strong> HubSpot portals</span
+                  >
                 </div>
               </div>
+              <style>
+                .usage-strip {
+                  display: inline-flex;
+                  align-items: center;
+                  flex-wrap: wrap;
+                  justify-content: center;
+                  gap: 0.5rem 1.25rem;
+                  padding: 0.6rem 1.4rem;
+                  border: 1px solid #e3e5ea;
+                  border-radius: 999px;
+                  background: #fff;
+                  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+                  font-size: 0.95rem;
+                  color: #5b6270;
+                }
+                .usage-item { display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
+                .usage-item i { color: #3676ea; font-size: 1.05rem; }
+                .usage-item strong { color: #111; font-weight: 700; }
+                .usage-sep { width: 1px; height: 1.1rem; background: #e3e5ea; }
+                @media (max-width: 480px) {
+                  .usage-strip { flex-direction: column; border-radius: 14px; gap: 0.35rem; }
+                  .usage-sep { display: none; }
+                }
+              </style>
             </div>
           </div>
           <div
